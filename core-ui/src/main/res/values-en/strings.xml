@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Windroid</string>
+    <string name="search_placeholder">Search apps, settings, or files</string>
+    <string name="pinned">Pinned</string>
+    <string name="recommended">Recommended</string>
+    <string name="all_apps">All apps</string>
+    <string name="power_sleep">Sleep</string>
+    <string name="power_lock">Lock</string>
+    <string name="power_restart">Restart</string>
+    <string name="power_shutdown">Shut down</string>
+    <string name="power_recovery">Reboot to Recovery</string>
+    <string name="power_bootloader">Reboot to Bootloader</string>
+    <string name="root_required">Root access is required for this action</string>
+    <string name="grant_root">Grant root</string>
+    <string name="root_active">Root mode active</string>
+    <string name="root_inactive">Root mode inactive</string>
+    <string name="confirm">Confirm</string>
+    <string name="cancel">Cancel</string>
+    <string name="close">Close</string>
+    <string name="back">Back</string>
+    <string name="refresh">Refresh</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="clear_all">Clear all</string>
+    <string name="permission_denied_fallback">Permission denied. Feature is running in fallback mode.</string>
+</resources>

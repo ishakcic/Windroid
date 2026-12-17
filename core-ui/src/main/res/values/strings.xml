@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Windroid</string>
+    <string name="search_placeholder">Uygulama, ayar veya dosya ara</string>
+    <string name="pinned">Sabitlenmiş</string>
+    <string name="recommended">Önerilen</string>
+    <string name="all_apps">Tüm uygulamalar</string>
+    <string name="power_sleep">Uyku</string>
+    <string name="power_lock">Kilitle</string>
+    <string name="power_restart">Yeniden Başlat</string>
+    <string name="power_shutdown">Kapat</string>
+    <string name="power_recovery">Recovery\'ye Yeniden Başlat</string>
+    <string name="power_bootloader">Bootloader\'a Yeniden Başlat</string>
+    <string name="root_required">Bu işlem için root izni gerekli</string>
+    <string name="grant_root">Root izni ver</string>
+    <string name="root_active">Root modu aktif</string>
+    <string name="root_inactive">Root modu pasif</string>
+    <string name="confirm">Onayla</string>
+    <string name="cancel">İptal</string>
+    <string name="close">Kapat</string>
+    <string name="back">Geri</string>
+    <string name="refresh">Yenile</string>
+    <string name="save">Kaydet</string>
+    <string name="delete">Sil</string>
+    <string name="clear_all">Tümünü temizle</string>
+    <string name="permission_denied_fallback">İzin verilmedi. İlgili özellik kısıtlı modda çalışıyor.</string>
+</resources>
